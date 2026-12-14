@@ -29,10 +29,10 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.ref }}
       - name: Setup Restyled
-        uses: restyled-io/actions/setup@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/setup@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
       - name: Run Restyled
         id: restyler
-        uses: restyled-io/actions/run@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/run@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
         with:
           fail-on-differences: true
 
@@ -61,9 +61,9 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name }}
           ref: ${{ github.event.pull_request.head.ref }}
       - name: Setup Restyled
-        uses: restyled-io/actions/setup@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/setup@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
       - name: Run Restyled
-        uses: restyled-io/actions/run@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/run@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
         with:
           fail-on-differences: true
 
@@ -73,10 +73,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Restyled
-        uses: restyled-io/actions/setup@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/setup@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
       - name: Run Restyled
         id: restyler
-        uses: restyled-io/actions/run@824125c0fb03ea726b186f3528678348ca9f17b8 # v4.4.34
+        uses: restyled-io/actions/run@32e1fd2462bc7c4ff82f964a63fa75550d146ed7 # v4.5.1
       - name: Close Restyled PR
         run: gh --repo "$REPO" pr close "$BRANCH" --delete-branch || true
         env:
